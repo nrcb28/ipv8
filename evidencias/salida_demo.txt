@@ -1,0 +1,16 @@
+DEMO OFFLINE: calculos y simulacion; no se envia trafico
+1. MISMO PAR DE 32 + 32 BITS, DOS NOTACIONES
+RN decimal: 64496; octetos: 0.0.251.240
+Historica -02: 0.0.251.240.192.0.2.1
+Canonica  -03: 64496-192.0.2.1
+Par de 64 bits (hex): 0000fbf0c0000201
+Recuperacion: RN=64496, LA=192.0.2.1
+Ejemplo RN cero: 0-192.0.2.1
+Prefijo LA /24: 64496-192.0.2.0/24
+2. ARP8: MODELO HISTORICO -02, TIEMPOS SIMULADOS
+Vecino con respuesta ARP8: t=10 ms -> IPv8
+Solo respuesta ARP4: t=60 ms -> IPv4
+ARP8 tardio; ARP4 gana: t=60 ms -> IPv4
+Sin respuestas: sin resolver; no inventamos capacidad
+Reutilizacion de cache (sin nueva sonda): IPv8
+La simulacion -02 no modela RN primario, VRF ni encapsulacion de -03.

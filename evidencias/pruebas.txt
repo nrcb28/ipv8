@@ -1,0 +1,12 @@
+test_discovery (test_demo_ipv8.DemoTests.test_discovery) ... ok
+test_extremes (test_demo_ipv8.DemoTests.test_extremes) ... ok
+test_invalid_inputs (test_demo_ipv8.DemoTests.test_invalid_inputs) ... ok
+test_known_vector (test_demo_ipv8.DemoTests.test_known_vector) ... ok
+test_notations (test_demo_ipv8.DemoTests.test_notations) ... ok
+test_prefix (test_demo_ipv8.DemoTests.test_prefix) ... ok
+test_render_threshold (test_demo_ipv8.DemoTests.test_render_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
