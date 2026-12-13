@@ -44,3 +44,7 @@ Estado IETF comprobado el 09-12-2026: `draft-thain-ipv8-03` es un borrador indiv
 [Registro oficial IETF](https://datatracker.ietf.org/doc/draft-thain-ipv8/)
 
 Pendiente: recibir y revisar el vídeo del autor, completar su URL real y la del post publicado, y realizar la entrega en Stream/Excel. Los marcadores pendientes no son enlaces definitivos.
+
+## Experimentar con el prefijo local
+
+Ejecuta `python demo_ipv8.py --local 192.0.2.130 --prefix 25`. La red local pasa a 192.0.2.128/25. Prueba también 0 y 32 y observa qué bits cambian. El RN se conserva.
