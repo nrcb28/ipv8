@@ -67,7 +67,11 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rn", type=int, default=64496)
     parser.add_argument("--local", default="192.0.2.1")
+    parser.add_argument("--prefix", type=int, default=24, metavar="N",
+                        help="longitud del prefijo local entre 0 y 32 (por defecto 24)")
     args = parser.parse_args(argv)
+    if not 0 <= args.prefix <= 32:
+        parser.error("--prefix debe estar entre 0 y 32")
     try:
         packed = address(args.rn, args.local)
     except ValueError as exc:
@@ -80,7 +84,7 @@ def main(argv=None):
     print(f"Par de 64 bits (hex): {packed:016x}")
     print(f"Recuperacion: RN={split_address(packed)[0]}, LA={split_address(packed)[1]}")
     print(f"Ejemplo RN cero: {render(0, args.local)}")
-    print(f"Prefijo LA /24: {local_prefix(args.rn, args.local + '/24')}")
+    print(f"Prefijo LA /{args.prefix}: {local_prefix(args.rn, args.local + '/' + str(args.prefix))}")
     print("2. ARP8: MODELO HISTORICO -02, TIEMPOS SIMULADOS")
     cases = [("Vecino con respuesta ARP8", 10, 5),
              ("Solo respuesta ARP4", None, 10),
